@@ -1,0 +1,5 @@
+# observation files decompressed by tools/extract.py
+*.obs
+*.obs.part
+
+fig/*.pptx

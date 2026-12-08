@@ -1,0 +1,117 @@
+rosbag2_bagfile_information:
+  version: 9
+  storage_identifier: mcap
+  duration:
+    nanoseconds: 1803000000000
+  starting_time:
+    nanoseconds_since_epoch: 1773378469000000000
+  message_count: 54091
+  topics_with_message_count:
+    - topic_metadata:
+        name: /base/gnss/observation
+        type: gnss_ros_standardization/msg/GnssObservations
+        serialization_format: cdr
+        offered_qos_profiles:
+          - history: keep_last
+            depth: 2000
+            reliability: reliable
+            durability: volatile
+            deadline:
+              sec: 0
+              nsec: 0
+            lifespan:
+              sec: 0
+              nsec: 0
+            liveliness: system_default
+            liveliness_lease_duration:
+              sec: 0
+              nsec: 0
+            avoid_ros_namespace_conventions: false
+        type_description_hash: ""
+      message_count: 18021
+    - topic_metadata:
+        name: /gnss/ephemeris
+        type: gnss_ros_standardization/msg/GnssEphemerides
+        serialization_format: cdr
+        offered_qos_profiles:
+          - history: keep_last
+            depth: 256
+            reliability: reliable
+            durability: transient_local
+            deadline:
+              sec: 0
+              nsec: 0
+            lifespan:
+              sec: 0
+              nsec: 0
+            liveliness: system_default
+            liveliness_lease_duration:
+              sec: 0
+              nsec: 0
+            avoid_ros_namespace_conventions: false
+        type_description_hash: ""
+      message_count: 28
+    - topic_metadata:
+        name: /gnss/observation
+        type: gnss_ros_standardization/msg/GnssObservations
+        serialization_format: cdr
+        offered_qos_profiles:
+          - history: keep_last
+            depth: 2000
+            reliability: reliable
+            durability: volatile
+            deadline:
+              sec: 0
+              nsec: 0
+            lifespan:
+              sec: 0
+              nsec: 0
+            liveliness: system_default
+            liveliness_lease_duration:
+              sec: 0
+              nsec: 0
+            avoid_ros_namespace_conventions: false
+        type_description_hash: ""
+      message_count: 18021
+    - topic_metadata:
+        name: /gnss/reference/solution
+        type: gnss_ros_standardization/msg/GnssSolution
+        serialization_format: cdr
+        offered_qos_profiles:
+          - history: keep_last
+            depth: 2000
+            reliability: reliable
+            durability: volatile
+            deadline:
+              sec: 0
+              nsec: 0
+            lifespan:
+              sec: 0
+              nsec: 0
+            liveliness: system_default
+            liveliness_lease_duration:
+              sec: 0
+              nsec: 0
+            avoid_ros_namespace_conventions: false
+        type_description_hash: ""
+      message_count: 18021
+  compression_format: ""
+  compression_mode: ""
+  relative_file_paths:
+    - steady_02_0.mcap
+    - steady_02_1.mcap
+  files:
+    - path: steady_02_0.mcap
+      starting_time:
+        nanoseconds_since_epoch: 1773378469000000000
+      duration:
+        nanoseconds: 1484200000000
+      message_count: 89046
+    - path: steady_02_1.mcap
+      starting_time:
+        nanoseconds_since_epoch: 1773379953300000000
+      duration:
+        nanoseconds: 318700000000
+      message_count: 19136
+  custom_data: ~
+  ros_distro: jazzy

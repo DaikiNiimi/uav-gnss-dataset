@@ -1,0 +1,3 @@
+# Store every file byte for byte: line-ending conversion would change the data
+# files and break SHA256SUMS.
+* -text
